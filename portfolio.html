@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+     <link rel="stylesheet" href="style.css">
+     </head>
+<body>
+    
+     <div id="Top"></div>
+     
+     <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+     </header>
+     <div class="container">
+
+        <div class="left">
+            <h1>Hi, I am</h1>
+
+            <h2>Full Stack Developer</h2>
+        </div>
+
+        <div class="right">
+            <img src="/profile.svg" alt="Developer illustration">
+        </div>
+
+    </div>
+  
+     <section id="about">
+        <h2>About me</h2>
+    <p>Hello! My name is Abhinav. I am learning web development and this is my first portfolio website.</p>
+    </section>
+
+
+  <hr>
+  <div class="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skill-container">
+
+            <div class="skill">
+                <h4>HTML</h4>
+                <p>Beginner</p>
+            </div>
+
+            <div class="skill">
+                <h4>CSS</h4>
+                <p>Beginner</p>
+            </div>
+
+            <div class="skill">
+                <h4>JavaScript</h4>
+                <p>Learning</p>
+            </div>
+
+        </div>
+
+    </div>
+  <hr>
+
+  <section id="projects">
+    <h2>My Project</h2>
+    
+    <div class="project-card">
+      <h3>Project 1</h3>
+      <p>A simple HTML &amp; CSS webpage.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Project 2</h3>
+      <p>Another awesome mini project.</p>
+    </div>
+  </section>
+
+  <hr>
+
+  
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form">
+      <table class="form-table">
+        <tr>
+          <td><label for="name">Name:</label></td>
+          <td><input type="text" id="name" name="name" placeholder="Enter your name" required></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td><input type="email" id="email" name="email" placeholder="Enter your email" required></td>
+        </tr>
+        <tr>
+          <td><label for="message">Message:</label></td>
+          <td><textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2" class="form-btn-cell">
+            <button type="submit" class="btn">Submit</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </section>
+
+</body>
+</html>

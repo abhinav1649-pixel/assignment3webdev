@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f7f6;
+  color: #333333
+  text-align: center;
+  padding-bottom: 60px;
+}
+
+
+header {
+  background-color: #a208b4;
+  color: #ffffff;
+  padding: 20px 0 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 12px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: #003d82;
+}
+
+
+section {
+  padding: 40px 20px;
+}
+
+section h2 {
+  font-size: 24px;
+  color: #111111;
+  margin-bottom: 20px;
+}
+
+
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #cccccc;
+  width: 90%;
+  margin: 0 auto;
+}
+
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background-color: #cde4ff;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  margin-bottom: 15px;
+}
+
+#about p {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.skills {
+    width: 100%;
+    padding: 10px 12px;
+}
+
+.skills h2 {
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 14px;
+}
+
+.skill {
+    background-color: #0750b5;
+    color: white;
+
+    width: 33.33%;
+    padding: 12px;
+
+    text-align: center;
+    border-radius: 6px;
+}
+
+.skill h4 {
+    font-size: 13px;
+}
+
+.skill p {
+    font-size: 10px;
+}
+
+.project-card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  width: 80%;
+  max-width: 550px;
+  margin: 15px auto;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.project-card h3 {
+  margin-bottom: 6px;
+  color: #222222;
+}
+
+.contact-form {
+  display: flex;
+  justify-content: center;
+}
+
+.form-table {
+  width: 80%;
+  max-width: 550px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border: 1px solid #0056b3;
+}
+
+.form-table td {
+  border: 1px solid #0056b3;
+  padding: 10px;
+}
+
+.form-table label {
+  font-weight: 600;
+}
+
+.form-table input, 
+.form-table textarea {
+  width: 95%;
+  padding: 8px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.form-btn-cell {
+  text-align: center;
+}
+.container {
+    width: 100%;
+    min-height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 10px;
+}
+
+/* Left Section */
+
+.left h1 {
+    font-size: 80px;
+    color: #cb3131;
+    margin-bottom: 10px;
+}
+
+.left h2 {
+    font-size: 80px;
+    color: rgb(180, 223, 21);
+    margin-bottom: 12px;
+}
+
+.left p {
+    font-size: 100px;
+    color: blue;
+}
+
+/* Right Section */
+
+.right img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.btn {
+  background-color: #0056b3;
+  color: #ffffff;
+  border: none;
+  padding: 10px 30px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #003d82;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #0056b3;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s;
+}
+
+.back-to-top:hover {
+    pass
+}
